@@ -1,0 +1,827 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title> Belajar Coding dari Tony joe</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #181515;
+    color: #252b36;
+    line-height: 1.8;
+}
+
+header {
+    background: #1c01a9;
+    color: hwb(0 100% 0%);
+    padding: 28px 8%;
+}
+
+header h1 {
+    font-size: 30px;
+}
+
+header p {
+    color: #ffffff;
+    margin-top: 5px;
+}
+
+nav {
+    background: #ffffff;
+    padding: 14px 8%;
+    display: flex;
+    gap: 22px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: lab(0% 0 0);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffffff;
+}
+
+.hero {
+    background: hwb(0 100% 0%);
+    padding: 55px 8%;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.hero h2 {
+    font-size: 32px;
+    color: #172554;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    max-width: 850px;
+    color: #4b5563;
+}
+
+.container {
+    max-width: 1050px;
+    margin: 35px auto;
+    padding: 0 20px;
+}
+
+.lesson {
+    background: white;
+    margin-bottom: 30px;
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid #e5e7eb;
+}
+
+.lesson h2 {
+    color: #1e3a8a;
+    font-size: 27px;
+    margin-bottom: 18px;
+}
+
+.lesson h3 {
+    color: #1d4ed8;
+    font-size: 20px;
+    margin-top: 25px;
+    margin-bottom: 8px;
+}
+
+.lesson p {
+    margin-bottom: 15px;
+    color: #4b5563;
+    text-align: left;
+}
+
+.lesson ul {
+    padding-left: 25px;
+    margin-bottom: 15px;
+    color: #4b5563;
+}
+
+.lesson li {
+    margin-bottom: 8px;
+}
+
+footer {
+    background: #172554;
+    color: white;
+    padding: 25px;
+    text-align: center;
+    margin-top: 50px;
+}
+
+@media(max-width:600px) {
+    header {
+        padding: 24px 6%;
+    }
+
+    .hero {
+        padding: 35px 6%;
+    }
+
+    .hero h2 {
+        font-size: 26px;
+    }
+
+    .container {
+        padding: 0 12px;
+    }
+
+    .lesson {
+        padding: 20px;
+    }
+
+    .lesson h2 {
+        font-size: 23px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1></h1>
+    <p>Tempat Belajar Teknologi dan Pemrograman dari Tony joe</p>
+</header>
+
+<nav>
+    <a href="#beranda">Beranda</a>
+    <a href="#html">HTML</a>
+    <a href="#css">CSS</a>
+    <a href="#javascript">JavaScript</a>
+    <a href="#linux">Linux</a>
+    <a href="#web">Web Development</a>
+</nav>
+
+<section class="hero" id="beranda">
+    <h2>Selamat Datang di website tony joe</h2>
+    <p>
+        website tony joe adalah tempat belajar bagi siapa saja yang ingin
+        mengenal dunia teknologi, komputer, website, dan pemrograman.
+        Website ini dibuat untuk pemula yang belum memiliki pengalaman
+        dalam dunia coding. Semua materi disusun menggunakan bahasa
+        Indonesia yang sederhana agar lebih mudah dipahami.
+    </p>
+    <p>
+        Belajar teknologi tidak harus langsung memahami hal-hal yang
+        rumit. Setiap orang bisa memulainya dari dasar. Hal terpenting
+        adalah memahami konsep, mengetahui fungsi setiap teknologi,
+        dan mempelajari bagaimana semuanya saling berhubungan.
+    </p>
+</section>
+
+<main class="container">
+
+<!-- HTML -->
+
+<section class="lesson" id="html">
+<h2>1. Mengenal HTML</h2>
+
+<h3>Apa Itu HTML?</h3>
+<p>
+HTML merupakan singkatan dari HyperText Markup Language.
+HTML adalah bahasa markup yang digunakan untuk menyusun struktur
+sebuah halaman website. Ketika seseorang membuka sebuah website,
+berbagai bagian seperti judul, paragraf, daftar, tautan, dan formulir
+memiliki susunan yang dapat ditentukan menggunakan HTML.
+</p>
+<p>
+Untuk memahaminya, bayangkan sebuah rumah. Sebelum rumah memiliki
+cat, pintu, jendela, dan perabotan, rumah tersebut membutuhkan
+kerangka dan susunan ruangan. HTML memiliki peran yang mirip dengan
+kerangka rumah. HTML menentukan bagian apa saja yang terdapat pada
+halaman website dan bagaimana bagian tersebut disusun.
+</p>
+<p>
+HTML bukan bahasa pemrograman seperti JavaScript. HTML lebih tepat
+disebut bahasa markup karena tugas utamanya adalah memberikan
+struktur dan makna pada konten website.
+</p>
+
+<h3>Fungsi HTML dalam Website</h3>
+<p>
+Fungsi utama HTML adalah membentuk susunan informasi yang ditampilkan
+kepada pengunjung. Tanpa HTML, browser tidak memiliki struktur dokumen
+website yang jelas untuk ditampilkan.
+</p>
+<p>
+HTML dapat digunakan untuk menyusun berbagai bagian halaman,
+misalnya judul utama, subjudul, paragraf penjelasan, daftar informasi,
+tautan menuju halaman lain, tabel, formulir, serta bagian navigasi.
+Setiap bagian memiliki tujuan masing-masing sehingga informasi
+website menjadi lebih teratur.
+</p>
+
+<h3>Bagaimana HTML Bekerja?</h3>
+<p>
+HTML bekerja dengan menyediakan dokumen yang kemudian dibaca oleh
+browser. Browser adalah aplikasi yang digunakan untuk membuka
+website, seperti Chrome, Firefox, dan Safari.
+</p>
+<p>
+Ketika pengunjung membuka halaman website, browser membaca susunan
+dokumen HTML, mengenali bagian-bagian di dalamnya, lalu menampilkan
+konten tersebut di layar. Hasil akhirnya adalah halaman website yang
+dapat dibaca dan digunakan oleh pengunjung.
+</p>
+
+<h3>Elemen dan Tag HTML</h3>
+<p>
+Dalam HTML terdapat bagian yang disebut tag dan elemen. Tag merupakan
+penanda yang digunakan untuk menunjukkan jenis atau fungsi suatu
+bagian konten. Sementara itu, elemen merupakan bagian dari dokumen
+HTML yang dibentuk berdasarkan struktur penandanya beserta kontennya.
+</p>
+<p>
+Setiap elemen memiliki tujuan tertentu. Ada elemen untuk membuat
+judul, ada yang digunakan untuk paragraf, dan ada pula yang digunakan
+untuk membuat tautan. Dengan memahami fungsi elemen, seseorang dapat
+menyusun halaman website secara lebih teratur dan memiliki makna.
+</p>
+
+<h3>Mengapa HTML Penting?</h3>
+<p>
+HTML merupakan salah satu dasar terpenting dalam pengembangan website.
+Seseorang yang ingin menjadi web developer sebaiknya memahami HTML
+sebelum mempelajari teknologi website yang lebih lanjut.
+</p>
+<p>
+HTML juga membantu mesin pencari dan teknologi pendukung memahami
+susunan serta makna konten sebuah halaman. Karena itu, mempelajari
+HTML bukan hanya tentang membuat tampilan website, tetapi juga
+tentang menyusun informasi agar mudah dibaca dan dipahami.
+</p>
+</section>
+
+<!-- CSS -->
+
+<section class="lesson" id="css">
+<h2>2. Mengenal CSS</h2>
+
+<h3>Apa Itu CSS?</h3>
+<p>
+CSS merupakan singkatan dari Cascading Style Sheets. CSS adalah
+bahasa stylesheet yang digunakan untuk mengatur tampilan halaman
+website. Jika HTML bertugas menyusun struktur website, CSS bertugas
+mengatur bagaimana struktur tersebut terlihat di layar.
+</p>
+<p>
+Bayangkan sebuah rumah yang sudah selesai dibangun. Rumah tersebut
+sudah mempunyai dinding, pintu, jendela, dan ruangan. Namun, tampilannya
+masih sederhana. Agar terlihat lebih menarik, rumah tersebut dapat
+diberi cat, dekorasi, pencahayaan, dan pengaturan ruangan.
+</p>
+<p>
+CSS memiliki peran seperti proses memperindah rumah tersebut.
+CSS membantu pengembang mengatur warna, ukuran tulisan, jarak antarbagian,
+latar belakang, posisi elemen, dan berbagai aspek tampilan lainnya.
+</p>
+
+<h3>Fungsi CSS</h3>
+<p>
+CSS digunakan untuk membuat website menjadi lebih menarik, nyaman
+dibaca, dan mudah digunakan. Tanpa pengaturan tampilan yang baik,
+halaman website dapat terlihat kurang teratur meskipun informasi
+di dalamnya sudah lengkap.
+</p>
+<p>
+Dengan CSS, pengembang dapat membuat tampilan judul menjadi lebih
+jelas, menentukan warna latar belakang, mengatur jarak antarparagraf,
+menyesuaikan ukuran tulisan, serta menyusun bagian-bagian halaman
+agar terlihat rapi.
+</p>
+
+<h3>Warna dan Tipografi</h3>
+<p>
+Warna merupakan salah satu bagian penting dalam desain website.
+Pemilihan warna yang tepat dapat membantu pengunjung membedakan
+bagian penting, membaca informasi, dan mengenali identitas sebuah
+website.
+</p>
+<p>
+Tipografi adalah pengaturan tampilan tulisan. Hal ini meliputi
+jenis huruf, ukuran huruf, ketebalan, dan jarak antarbaris.
+Tipografi yang baik membuat informasi lebih nyaman dibaca,
+terutama pada halaman yang berisi banyak penjelasan.
+</p>
+
+<h3>Tata Letak Website</h3>
+<p>
+Tata letak atau layout merupakan cara menyusun berbagai bagian
+website pada halaman. Tata letak yang baik membuat pengunjung
+mudah menemukan menu, membaca materi, dan memahami hubungan
+antara satu bagian dengan bagian lainnya.
+</p>
+<p>
+Dalam sebuah website, bagian navigasi biasanya diletakkan di area
+yang mudah ditemukan. Konten utama ditempatkan pada bagian yang
+nyaman dibaca, sedangkan informasi tambahan dapat ditempatkan
+di bagian samping atau bawah halaman.
+</p>
+
+<h3>Website Responsif</h3>
+<p>
+Website responsif adalah website yang mampu menyesuaikan tampilannya
+dengan ukuran layar perangkat yang digunakan. Pengunjung mungkin
+membuka website melalui komputer, laptop, tablet, atau ponsel.
+Setiap perangkat memiliki ukuran layar yang berbeda.
+</p>
+<p>
+CSS membantu pengembang membuat tampilan yang tetap nyaman pada
+berbagai ukuran layar. Dengan desain responsif, pengunjung tidak
+perlu terus-menerus memperbesar atau menggeser halaman ke samping
+untuk membaca informasi.
+</p>
+
+<h3>Hubungan HTML dan CSS</h3>
+<p>
+HTML dan CSS memiliki tugas yang berbeda tetapi saling melengkapi.
+HTML menyediakan struktur dan isi halaman, sedangkan CSS mengatur
+tampilan dari struktur tersebut.
+</p>
+<p>
+Keduanya merupakan dasar penting dalam pembuatan tampilan website.
+Dengan memahami HTML dan CSS, pemula dapat mulai mengerti bagaimana
+sebuah halaman website dibentuk dan mengapa setiap halaman dapat
+memiliki desain yang berbeda.
+</p>
+</section>
+
+<!-- JAVASCRIPT -->
+
+<section class="lesson" id="javascript">
+<h2>3. Mengenal JavaScript</h2>
+
+<h3>Apa Itu JavaScript?</h3>
+<p>
+JavaScript adalah bahasa pemrograman yang banyak digunakan dalam
+pengembangan website. JavaScript memungkinkan sebuah halaman website
+melakukan tindakan tertentu ketika pengunjung berinteraksi dengannya.
+</p>
+<p>
+Jika HTML adalah kerangka rumah dan CSS adalah bagian yang mengatur
+penampilannya, JavaScript dapat diibaratkan sebagai sistem yang
+membuat beberapa bagian rumah bisa bekerja secara otomatis.
+JavaScript membuat website tidak hanya menampilkan informasi,
+tetapi juga dapat memberikan respons terhadap tindakan pengguna.
+</p>
+<p>
+JavaScript berbeda dari Java. Keduanya merupakan bahasa pemrograman
+yang berbeda meskipun memiliki nama yang hampir sama.
+</p>
+
+<h3>Fungsi JavaScript</h3>
+<p>
+JavaScript digunakan untuk menambahkan interaksi dan perilaku pada
+website. Misalnya, ketika pengunjung menekan sebuah tombol,
+website dapat memberikan tanggapan sesuai dengan tindakan tersebut.
+</p>
+<p>
+JavaScript juga dapat digunakan untuk memeriksa data formulir,
+memperbarui informasi pada halaman, menampilkan pesan, membuat
+menu interaktif, dan mengelola berbagai tindakan yang dilakukan
+oleh pengunjung.
+</p>
+
+<h3>Mengenal Variabel</h3>
+<p>
+Dalam pemrograman, variabel adalah tempat untuk menyimpan informasi
+yang dapat digunakan kembali ketika program berjalan. Informasi
+tersebut dapat berupa nama, angka, teks, status, maupun jenis data
+lainnya.
+</p>
+<p>
+Variabel dapat dibayangkan seperti sebuah kotak penyimpanan.
+Setiap kotak dapat memiliki nama dan berisi informasi tertentu.
+Ketika program membutuhkan informasi tersebut, program dapat
+menggunakan nilai yang tersimpan di dalam variabel.
+</p>
+
+<h3>Mengenal Tipe Data</h3>
+<p>
+Tipe data merupakan pengelompokan jenis informasi yang digunakan
+dalam sebuah program. Tidak semua informasi memiliki bentuk yang
+sama. Ada informasi berupa tulisan, angka, nilai benar atau salah,
+dan kumpulan data.
+</p>
+<p>
+Memahami tipe data penting karena setiap jenis informasi dapat
+memiliki cara pengolahan yang berbeda. Dengan mengenali tipe data,
+pengembang dapat membuat program yang lebih teratur dan mengurangi
+kesalahan dalam pengolahan informasi.
+</p>
+
+<h3>Logika dan Kondisi</h3>
+<p>
+Program komputer sering kali harus mengambil keputusan berdasarkan
+keadaan tertentu. Dalam pemrograman, keputusan tersebut dapat
+ditentukan menggunakan logika dan kondisi.
+</p>
+<p>
+Contohnya adalah sebuah sistem yang memeriksa apakah seseorang
+sudah mengisi formulir dengan lengkap. Jika semua informasi
+yang diperlukan tersedia, sistem dapat melanjutkan proses.
+Jika masih ada informasi yang kosong, sistem dapat meminta
+pengguna melengkapinya terlebih dahulu.
+</p>
+
+<h3>Apa Itu Fungsi dalam Pemrograman?</h3>
+<p>
+Fungsi adalah bagian dari program yang dibuat untuk menjalankan
+tugas tertentu. Fungsi membantu pengembang mengelompokkan pekerjaan
+program agar lebih mudah diatur, dipahami, dan digunakan kembali.
+</p>
+<p>
+Bayangkan sebuah mesin yang memiliki tugas khusus. Ketika dibutuhkan,
+mesin tersebut dapat menjalankan tugasnya tanpa harus membuat
+seluruh proses dari awal. Fungsi memiliki konsep yang hampir sama
+dalam sebuah program.
+</p>
+
+<h3>Peran JavaScript dalam Website Modern</h3>
+<p>
+Banyak website modern menggunakan JavaScript untuk memberikan
+pengalaman yang lebih interaktif. Website tidak hanya menjadi
+tempat membaca informasi, tetapi juga dapat menjadi aplikasi
+yang digunakan untuk berbagai kebutuhan.
+</p>
+<p>
+JavaScript juga dapat digunakan di luar browser, misalnya untuk
+membangun aplikasi pada sisi server. Karena kemampuannya yang luas,
+JavaScript menjadi salah satu bahasa pemrograman yang banyak
+dipelajari oleh orang yang ingin memasuki dunia pengembangan
+perangkat lunak.
+</p>
+</section>
+
+<!-- LINUX -->
+
+<section class="lesson" id="linux">
+<h2>4. Mengenal Linux</h2>
+
+<h3>Apa Itu Linux?</h3>
+<p>
+Linux adalah keluarga sistem operasi berbasis kernel Linux.
+Dalam penggunaan sehari-hari, istilah Linux sering digunakan
+untuk menyebut sistem operasi yang menggabungkan kernel Linux
+dengan berbagai perangkat lunak pendukung.
+</p>
+<p>
+Sistem operasi adalah perangkat lunak utama yang mengatur
+hubungan antara pengguna, aplikasi, dan perangkat keras komputer.
+Sistem operasi membantu komputer menjalankan program, mengelola
+file, menggunakan memori, dan mengatur berbagai perangkat.
+</p>
+<p>
+Linux dikenal sebagai sistem yang bersifat open source.
+Artinya, kode sumbernya dapat dipelajari, diperiksa, dan
+dikembangkan oleh masyarakat sesuai dengan ketentuan lisensinya.
+Hal ini membuat Linux memiliki komunitas pengembang yang luas.
+</p>
+
+<h3>Sejarah Singkat Linux</h3>
+<p>
+Linux mulai dikembangkan oleh Linus Torvalds pada tahun 1991.
+Pada awalnya, proyek ini dibuat sebagai sistem operasi yang
+dapat dipelajari dan dikembangkan bersama oleh para pengembang.
+Seiring berjalannya waktu, Linux berkembang menjadi teknologi
+yang digunakan di berbagai bidang.
+</p>
+<p>
+Saat ini, Linux digunakan pada komputer pribadi, server,
+perangkat jaringan, sistem tertanam, dan berbagai perangkat
+teknologi lainnya. Linux juga menjadi bagian penting dari
+infrastruktur internet modern.
+</p>
+
+<h3>Apa Itu Kernel?</h3>
+<p>
+Kernel adalah bagian inti dari sebuah sistem operasi.
+Kernel bertugas mengatur komunikasi antara perangkat lunak
+dan perangkat keras komputer.
+</p>
+<p>
+Ketika sebuah aplikasi membutuhkan memori, waktu pemrosesan,
+atau akses ke perangkat tertentu, sistem operasi mengelola
+kebutuhan tersebut melalui kernel. Dengan demikian, kernel
+membantu berbagai bagian komputer bekerja secara teratur.
+</p>
+
+<h3>Mengenal Distribusi Linux</h3>
+<p>
+Distribusi Linux atau distro adalah sistem operasi yang
+menggunakan kernel Linux bersama kumpulan perangkat lunak
+dan pengaturan tertentu.
+</p>
+<p>
+Setiap distribusi dapat memiliki tampilan, aplikasi bawaan,
+sistem pengelolaan perangkat lunak, dan tujuan penggunaan
+yang berbeda. Ada distribusi yang dirancang untuk pemula,
+ada yang berfokus pada server, dan ada pula yang ditujukan
+untuk kebutuhan pengembangan atau administrasi sistem.
+</p>
+<p>
+Beberapa distribusi Linux yang dikenal luas adalah Ubuntu,
+Debian, Fedora, Linux Mint, dan Arch Linux. Masing-masing
+memiliki karakteristik dan komunitas penggunanya sendiri.
+</p>
+
+<h3>Apa Itu Terminal?</h3>
+<p>
+Terminal adalah aplikasi yang menyediakan antarmuka berbasis
+teks untuk berinteraksi dengan sistem operasi. Melalui terminal,
+pengguna dapat memberikan instruksi kepada komputer tanpa harus
+selalu menggunakan tampilan grafis.
+</p>
+<p>
+Bagi pemula, terminal mungkin terlihat berbeda dari tampilan
+komputer pada umumnya. Namun, terminal merupakan salah satu
+alat penting dalam dunia Linux karena banyak pekerjaan teknis
+dapat dilakukan melalui antarmuka tersebut.
+</p>
+
+<h3>Apa Itu Shell?</h3>
+<p>
+Shell adalah program yang menjadi penghubung antara pengguna
+dan sistem operasi melalui instruksi berbasis teks. Shell
+menerima instruksi, memprosesnya, kemudian meminta sistem
+menjalankan tugas yang sesuai.
+</p>
+<p>
+Terminal dan shell bukanlah hal yang sama. Terminal merupakan
+aplikasi tempat pengguna berinteraksi, sedangkan shell adalah
+program yang memproses instruksi di dalam lingkungan tersebut.
+</p>
+
+<h3>Sistem File Linux</h3>
+<p>
+Sistem file merupakan cara sistem operasi menyimpan,
+mengatur, dan menemukan data pada perangkat penyimpanan.
+Di Linux, file dan direktori disusun dalam sebuah struktur
+yang memiliki susunan tertentu.
+</p>
+<p>
+Direktori memiliki fungsi yang mirip dengan folder pada
+sistem operasi lain. Direktori dapat berisi file maupun
+direktori lainnya. Susunan tersebut membantu pengguna
+mengelompokkan dokumen, aplikasi, konfigurasi, dan berbagai
+informasi sistem.
+</p>
+
+<h3>Pengguna dan Hak Akses</h3>
+<p>
+Linux memiliki sistem pengguna dan hak akses untuk mengatur
+siapa yang dapat membaca, mengubah, atau menjalankan suatu
+file. Pengaturan ini penting agar data dan bagian sistem
+tidak dapat diubah sembarangan.
+</p>
+<p>
+Dalam sebuah komputer yang digunakan oleh beberapa orang,
+setiap pengguna dapat memiliki akun dan izin yang berbeda.
+Pengaturan hak akses membantu menjaga keteraturan dan
+keamanan sistem.
+</p>
+
+<h3>Apa Itu Package Manager?</h3>
+<p>
+Package manager adalah sistem yang membantu pengguna mengelola
+perangkat lunak pada distribusi Linux. Melalui sistem ini,
+pengguna dapat memasang, memperbarui, dan menghapus aplikasi
+dengan cara yang lebih teratur.
+</p>
+<p>
+Setiap distribusi Linux dapat menggunakan package manager
+yang berbeda. Sistem tersebut juga membantu mengelola
+ketergantungan perangkat lunak, yaitu komponen lain yang
+dibutuhkan agar sebuah aplikasi dapat berjalan.
+</p>
+
+<h3>Kelebihan Linux</h3>
+<p>
+Linux memiliki beberapa kelebihan, seperti sifatnya yang
+open source, pilihan distribusi yang beragam, kemampuan
+pengaturan yang luas, dan dukungan komunitas yang besar.
+Linux juga banyak digunakan pada server karena dapat
+disesuaikan dengan kebutuhan pengelolaan sistem.
+</p>
+<p>
+Namun, Linux juga membutuhkan proses pembelajaran.
+Beberapa aplikasi mungkin memiliki dukungan yang berbeda
+dibandingkan sistem operasi lain. Karena itu, pemula
+sebaiknya mempelajari dasar-dasarnya secara bertahap.
+</p>
+
+<h3>Penggunaan Linux dalam Dunia Teknologi</h3>
+<p>
+Linux digunakan dalam berbagai bidang teknologi. Banyak
+server internet menggunakan Linux untuk menjalankan
+layanan website dan aplikasi. Linux juga digunakan dalam
+pengembangan perangkat lunak, pengelolaan jaringan,
+komputasi awan, dan berbagai sistem teknologi lainnya.
+</p>
+<p>
+Mempelajari Linux dapat membantu seseorang memahami
+bagaimana komputer dan server bekerja. Pengetahuan ini
+berguna bagi orang yang ingin mempelajari administrasi
+sistem, jaringan komputer, keamanan informasi, maupun
+pengembangan perangkat lunak.
+</p>
+</section>
+
+<!-- WEB DEVELOPMENT -->
+
+<section class="lesson" id="web">
+<h2>5. Mengenal Web Development</h2>
+
+<h3>Apa Itu Web Development?</h3>
+<p>
+Web Development adalah proses membuat, membangun, dan
+mengembangkan sebuah website atau aplikasi berbasis web.
+Proses ini tidak hanya berhubungan dengan tampilan halaman,
+tetapi juga mencakup cara website mengolah informasi,
+menyimpan data, dan berkomunikasi dengan pengguna.
+</p>
+<p>
+Sebuah website sederhana mungkin hanya berisi beberapa
+halaman informasi. Namun, website yang lebih kompleks
+dapat memiliki akun pengguna, sistem pencarian, penyimpanan
+data, halaman transaksi, dan berbagai fitur lainnya.
+</p>
+
+<h3>Apa Itu Frontend?</h3>
+<p>
+Frontend adalah bagian dari website yang berhubungan
+langsung dengan pengunjung. Semua bagian yang dapat
+dilihat dan digunakan oleh pengunjung termasuk dalam
+lingkup frontend.
+</p>
+<p>
+Contohnya adalah menu navigasi, tombol, judul, paragraf,
+formulir, warna, dan tata letak halaman. Tujuan frontend
+adalah membuat website mudah digunakan, mudah dipahami,
+dan nyaman dilihat.
+</p>
+<p>
+HTML, CSS, dan JavaScript merupakan teknologi dasar
+yang sering digunakan untuk membangun frontend website.
+Ketiganya memiliki tugas berbeda tetapi saling melengkapi.
+</p>
+
+<h3>Apa Itu Backend?</h3>
+<p>
+Backend adalah bagian dari website yang bekerja di
+belakang layar. Pengunjung biasanya tidak melihat
+proses backend secara langsung, tetapi proses tersebut
+membantu website menjalankan berbagai fungsi.
+</p>
+<p>
+Backend dapat bertugas memproses informasi dari formulir,
+mengatur akun pengguna, memeriksa data, mengelola akses,
+dan berkomunikasi dengan database.
+</p>
+<p>
+Backend sangat penting bagi website yang memiliki
+fitur lebih kompleks karena bagian inilah yang mengatur
+banyak proses utama sebuah aplikasi web.
+</p>
+
+<h3>Apa Itu Database?</h3>
+<p>
+Database atau basis data adalah tempat untuk menyimpan
+dan mengatur informasi secara terstruktur. Sebuah website
+dapat menggunakan database untuk menyimpan data akun,
+artikel, produk, komentar, dan berbagai informasi lainnya.
+</p>
+<p>
+Contohnya, ketika seseorang membuat akun pada sebuah
+website, informasi akun tersebut dapat disimpan di
+database. Ketika pengguna kembali masuk ke website,
+sistem dapat memeriksa informasi yang tersimpan untuk
+mengenali akun tersebut.
+</p>
+
+<h3>Apa Itu Domain?</h3>
+<p>
+Domain adalah nama yang digunakan untuk mengakses
+sebuah website di internet. Domain membantu pengunjung
+mengingat alamat website tanpa harus mengetik alamat
+angka yang digunakan oleh komputer untuk berkomunikasi.
+</p>
+<p>
+Nama domain biasanya memiliki bagian nama dan ekstensi.
+Pemilihan nama domain sebaiknya dibuat sederhana,
+mudah diingat, dan sesuai dengan tujuan website.
+</p>
+
+<h3>Apa Itu Hosting?</h3>
+<p>
+Hosting adalah layanan yang menyediakan tempat dan
+sumber daya agar file website dapat disimpan dan
+diakses melalui internet.
+</p>
+<p>
+Ketika seseorang membuat website di komputer sendiri,
+website tersebut belum tentu dapat diakses oleh orang
+lain melalui internet. Agar bisa diakses secara online,
+file website perlu ditempatkan pada layanan hosting
+atau server yang dapat dijangkau pengunjung.
+</p>
+
+<h3>Apa Itu DNS?</h3>
+<p>
+DNS merupakan singkatan dari Domain Name System.
+DNS membantu menerjemahkan nama domain menjadi
+informasi alamat jaringan yang diperlukan agar
+perangkat dapat menemukan server tujuan.
+</p>
+<p>
+DNS dapat diibaratkan seperti buku kontak. Seseorang
+lebih mudah mengingat nama kontak daripada menghafalkan
+nomor telepon. Dengan konsep yang mirip, DNS membantu
+komputer menemukan tujuan berdasarkan nama domain.
+</p>
+
+<h3>Bagaimana Website Bekerja?</h3>
+<p>
+Ketika seseorang mengetik alamat website di browser,
+browser akan berusaha menemukan server yang menyimpan
+website tersebut. Proses pencarian tujuan dibantu
+oleh sistem DNS.
+</p>
+<p>
+Setelah server ditemukan, browser dapat meminta
+dokumen dan informasi yang diperlukan untuk
+menampilkan halaman. Server kemudian memberikan
+respons kepada browser. Browser memproses informasi
+tersebut dan menampilkan website kepada pengunjung.
+</p>
+<p>
+Pada website yang memiliki fitur interaktif,
+prosesnya bisa lebih panjang. Browser mungkin
+mengirimkan informasi ke backend, backend mengolah
+permintaan tersebut, kemudian mengambil atau
+menyimpan informasi di database sebelum memberikan
+hasilnya kembali.
+</p>
+
+<h3>Perbedaan Website dan Aplikasi Web</h3>
+<p>
+Website biasanya merujuk pada kumpulan halaman yang
+dapat diakses melalui browser. Website dapat digunakan
+untuk menyampaikan informasi, menampilkan berita,
+memperkenalkan perusahaan, atau menyediakan materi
+pembelajaran.
+</p>
+<p>
+Aplikasi web memiliki fungsi yang lebih berorientasi
+pada interaksi dan penyelesaian tugas. Contohnya
+adalah layanan pengelolaan dokumen, aplikasi belajar,
+dan sistem pengelolaan data yang dijalankan melalui
+browser.
+</p>
+<p>
+Keduanya dapat menggunakan teknologi web yang sama.
+Perbedaannya lebih banyak terletak pada tujuan,
+fitur, dan cara pengguna berinteraksi dengan layanan
+tersebut.
+</p>
+
+<h3>Kesimpulan Web Development</h3>
+<p>
+Web Development merupakan bidang yang menggabungkan
+berbagai pengetahuan teknologi untuk membangun
+website dan aplikasi web. Seseorang yang mempelajarinya
+perlu memahami struktur halaman, desain, pemrograman,
+pengolahan data, serta cara kerja internet.
+</p>
+<p>
+Bagi pemula, pembelajaran dapat dimulai dengan
+memahami HTML, kemudian CSS, lalu JavaScript.
+Setelah memahami dasar frontend, pembelajaran
+dapat dilanjutkan ke backend, database, domain,
+hosting, dan teknologi pendukung lainnya.
+</p>
+</section>
+
+</main>
+
+<footer>
+    <h3>website tony joe</h3>
+    <p>Belajar teknologi dimulai dari memahami dasar.</p>
+    <p>&copy; 2026 website tony joe Semua Hak Dilindungi.</p>
+</footer>
+
+</body>
+</html>
